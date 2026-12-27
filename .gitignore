@@ -1,0 +1,8 @@
+.vscode/
+.last-download-path.txt
+videos/*
+!videos/.gitkeep
+transcripts/*
+!transcripts/.gitkeep
+tools/*
+!tools/.gitkeep
