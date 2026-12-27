@@ -1,5 +1,6 @@
 .vscode/
 .last-download-path.txt
+.last-download-id.txt
 videos/*
 !videos/.gitkeep
 transcripts/*
